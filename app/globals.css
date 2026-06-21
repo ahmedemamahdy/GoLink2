@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f9f8;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: #231f20;
+  -webkit-font-smoothing: antialiased;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic), sans-serif;
+}
+
+/* Hide scrollbar for clean preview panels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Dark ink surface (brand black) — pairs with white text + lime accents */
+.gl-gradient {
+  background: linear-gradient(135deg, #2c2829 0%, #15110f 100%);
+}
+
+/* Lime brand surface — pairs with ink/black text */
+.gl-lime {
+  background: linear-gradient(135deg, #d6e88f 0%, #ccdf7d 100%);
+}
+
+.gl-phone-shadow {
+  box-shadow: 0 30px 60px -20px rgba(35, 31, 32, 0.4);
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-floaty {
+  animation: floaty 5s ease-in-out infinite;
+}
